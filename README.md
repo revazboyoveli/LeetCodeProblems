@@ -174,4 +174,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0190-reverse-bits](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0191-number-of-1-bits) |
+## Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
