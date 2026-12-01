@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0367-valid-perfect-square](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0367-valid-perfect-square) |
+| [0371-sum-of-two-integers](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0371-sum-of-two-integers) |
 ## Recursion
 |  |
 | ------- |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0190-reverse-bits](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0191-number-of-1-bits) |
+| [0371-sum-of-two-integers](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0371-sum-of-two-integers) |
 ## Tree
 |  |
 | ------- |
