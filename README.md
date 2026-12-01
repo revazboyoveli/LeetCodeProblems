@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0242-valid-anagram) |
 ## Quicksort
 |  |
 | ------- |
@@ -61,11 +62,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 ## String
 |  |
 | ------- |
 | [0139-word-break](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0139-word-break) |
+| [0242-valid-anagram](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0647-palindromic-substrings](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0647-palindromic-substrings) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
