@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0049-group-anagrams](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0074-search-a-2d-matrix) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0242-valid-anagram) |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0169-majority-element) |
@@ -69,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0424-longest-repeating-character-replacement) |
