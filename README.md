@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0062-unique-paths) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0139-word-break](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0152-maximum-product-subarray) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0367-valid-perfect-square) |
@@ -237,4 +239,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0208-implement-trie-prefix-tree) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
