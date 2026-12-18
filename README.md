@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0031-next-permutation) |
+| [0143-reorder-list](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0647-palindromic-substrings](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0647-palindromic-substrings) |
 ## Divide and Conquer
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Segment Tree
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0050-powx-n) |
+| [0143-reorder-list](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0143-reorder-list) |
 ## Union-Find
 |  |
 | ------- |
@@ -186,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0143-reorder-list](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0143-reorder-list) |
 ## Counting
 |  |
 | ------- |
