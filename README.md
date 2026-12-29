@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0371-sum-of-two-integers) |
 | [2769-find-the-maximum-achievable-number](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/2769-find-the-maximum-achievable-number) |
+| [3783-mirror-distance-of-an-integer](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3783-mirror-distance-of-an-integer) |
 ## Recursion
 |  |
 | ------- |
