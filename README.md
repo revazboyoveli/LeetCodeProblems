@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [3668-restore-finishing-order](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3668-restore-finishing-order) |
+| [3945-digit-frequency-score](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3945-digit-frequency-score) |
 ## String
 |  |
 | ------- |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2769-find-the-maximum-achievable-number](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3783-mirror-distance-of-an-integer](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3783-mirror-distance-of-an-integer) |
+| [3945-digit-frequency-score](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
 | ------- |
