@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3668-restore-finishing-order](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3668-restore-finishing-order) |
+| [3925-concatenate-array-with-reverse](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3925-concatenate-array-with-reverse) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0054-spiral-matrix) |
 | [0289-game-of-life](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/0289-game-of-life) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3925-concatenate-array-with-reverse](https://github.com/revazboyoveli/LeetCode-Problems/tree/master/3925-concatenate-array-with-reverse) |
 ## Stack
 |  |
 | ------- |
